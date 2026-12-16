@@ -1,0 +1,7 @@
+; R0=5, R1=7, R2=R0+R1; store result at address 80; output R2 signed.
+00:2005
+02:2107
+04:5201
+06:3280
+08:F201
+0A:C000

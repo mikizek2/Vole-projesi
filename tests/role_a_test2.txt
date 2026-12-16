@@ -1,0 +1,7 @@
+; Store 0A at address 0C, load it back into R0, and output unsigned.
+00:200A
+02:300C
+04:100C
+06:F000
+08:C000
+0C:00
