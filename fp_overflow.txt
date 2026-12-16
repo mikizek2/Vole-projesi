@@ -1,0 +1,6 @@
+; 7.5 + 0.5 = 8.0, which needs an unsupported exponent (+4).
+00: 207F
+02: 2148
+04: 6201
+06: F203
+08: C000

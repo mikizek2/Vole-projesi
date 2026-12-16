@@ -1,0 +1,6 @@
+; 2.5 + 0.125 is truncated to 2.5 in the 4-bit mantissa format
+00: 206A
+02: 2128
+04: 6201
+06: F203
+08: C000
